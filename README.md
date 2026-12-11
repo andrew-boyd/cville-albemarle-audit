@@ -1,101 +1,138 @@
 # Charlottesville & Albemarle Public Spending Audit
 
-A practical playbook for requesting, auditing, and verifying local government Purchasing Card (P-Card) spending in the **City of Charlottesville** and **Albemarle County** using the Virginia Freedom of Information Act (VFOIA).
+A practical, Virginia-FOIA-grounded playbook for requesting, auditing, and verifying Purchasing Card (P-Card) spending in the **City of Charlottesville** and **Albemarle County**.
 
 ## Strategy: Two Waves
 
-1. **Wave 1 — Raw Data & Policy:** Request only the P-Card policy manual (PDF) and the raw transaction ledger (CSV/XLSX). **Do not request receipts or PDF statements in Wave 1**—manual redaction of PDFs is what triggers $5,000+ fee quotes.
-2. **Wave 2 — Targeted Proof:** Run automated anomaly checks on the CSV, cross-check suspicious vendors against public corporate/property records, then FOIA receipts, statements, and emails *only* for the top unexplained leads.
-
-* **Expected Wave 1 cost:** $0–$150 per agency (Charlottesville waives fees under 15 minutes of staff time).
-* **Expected turnaround:** 2–4 weeks (5 working days initial response + optional 7-working-day extension).
+1. **Wave 1 — Historical Policies & Raw Ledgers:** Request all P-Card policies effective during your review period plus existing electronic transaction exports (CSV/XLSX). **Do not request receipts, monthly statements, or emails in Wave 1**—document-level review and redaction drive up staff-time fees.
+2. **Wave 2 — Targeted Proof:** Run deterministic checks on the exports, cross-check suspicious vendors against public corporate and property records, then FOIA receipts, approvals, and emails *only* for the specific flagged transactions (plus a small random baseline sample).
 
 ---
 
 ## Where to File
 
-### Primary Targets
+### Primary Local Governments
 
-| Agency | Portal | FOIA Contact |
+| Agency | Online Portal / Info | FOIA Contact |
 |---|---|---|
-| **City of Charlottesville** | [Submit a FOIA Request](https://www.charlottesville.gov/774/Submit-a-FOIA-Request) | City Attorney's Office · `FOIA@charlottesville.gov` · (434) 970-3827 |
-| **Albemarle County** | [Albemarle FOIA Portal](https://www.albemarle.org/government/county-attorney/freedom-of-information-act) | James Douglas · `jdouglas@albemarle.org` · (434) 972-4067 ext. 7930 |
+| **City of Charlottesville** | [GovQA Request Center](https://charlottesvilleva.govqa.us/WEBAPP/_rs/) ([FOIA Info](https://www.charlottesville.gov/774/Submit-a-FOIA-Request)) | Monica Mallory, FOIA & Records Officer · `FOIA@charlottesville.gov` · (434) 970-3827 |
+| **Albemarle County** | [Albemarle FOIA Page](https://www.albemarle.org/government/county-attorney/freedom-of-information-act) | James Douglas · `jdouglas@albemarle.org` · (434) 972-4067 ext. 7930<br>Finance contact: Lara Andrake · (434) 296-5855 ext. 3012 |
 
-### School Divisions (Separate Public Bodies)
+### School Boards (Separate Bodies Corporate)
 
-Virginia school divisions are legally separate from city/county governments and account for ~40–55% of local tax spending.
+Virginia school boards are separate public bodies (`Va. Code § 22.1-71`). **Coordinate Albemarle County and ACPS before paying for duplicate searches**—Albemarle's Finance Department administers procurement for both the county government and ACPS and runs the county P-card program.
 
 | Agency | FOIA Contact |
 |---|---|
-| **Charlottesville City Schools (CCS)** | Amanda Korman Simalchik · `kormana1@charlottesvilleschools.org` |
-| **Albemarle County Public Schools (ACPS)** | Jason Grant · `FOIArequest@k12albemarle.org` |
+| **Charlottesville City Schools (CCS)** | Amanda Korman Simalchik (`simalca1@charlottesvilleschools.org` / `kormana1@charlottesvilleschools.org`*, (434) 245-2955) & John Shifflett (`shifflj1@charlottesvilleschools.org`, (434) 245-2962) |
+| **Albemarle County Public Schools (ACPS)** | Jason Grant · `FOIArequest@k12albemarle.org` · (434) 296-5820 |
+
+*\*CCS's official page publishes both addresses for Amanda Korman Simalchik; copy John Shifflett and confirm Amanda's active mailbox.*
+
+Before filing, check Charlottesville's [GovQA public-records archive](https://charlottesvilleva.govqa.us/WEBAPP/_rs/), [Open Data](https://opendata.charlottesville.org/), and [Transparency Portal](https://charlottesville.gov/1777/Transparency-Portal), Albemarle's [Finance & Budget page](https://www.albemarle.org/government/finance), and [eVA public spend reports](https://eva.virginia.gov/). See [docs/agencies-and-contacts.md](docs/agencies-and-contacts.md) for regional authorities (RWSA/RSWA, ACSA, CUA 911, Airport, Jail, JMRL, JAUNT, CRHA, UVA).
 
 ---
 
 ## Virginia FOIA Rules to Know
 
-* **Virginia Citizenship Required (`Va. Code § 2.2-3704(A)`):** The requester must be a Virginia citizen and include their name and Virginia street address.
-* **CSV Export Right (`Va. Code § 2.2-3704(G)`):** Exporting an existing database to CSV/XLSX and excluding exempt columns (such as full card numbers) is legally *not* "creating a new record."
-* **Timeline (`Va. Code § 2.2-3704(B)`):** Agencies must respond within **5 working days**, with one **7-working-day extension** allowed if practically impossible (12 working days max).
-* **Cost & Clock Tolling (`Va. Code § 2.2-3704(F), (H)`):** Charges are limited to actual base staff time (no general overhead). Request an advance written estimate. Estimates and deposits (permitted if estimated cost exceeds $200) **pause the statutory clock** until you reply or pay—respond the same day.
-* **Disputes:** If an agency stalls or inflates fees, contact the [Virginia FOIA Advisory Council](https://foiacouncil.dls.virginia.gov/) (`foiacouncil@dls.virginia.gov` · (804) 698-1810) for free mediation.
+* **Eligibility (`Va. Code § 2.2-3704(A)`):** Open to Virginia citizens and qualifying Virginia newspaper, magazine, radio, and television representatives. Custodians may require your name and legal address—include both up front to avoid delays. Written email requests are valid; portals are optional.
+* **Deadlines (`§ 2.2-3704(B), (C)`):** Initial response due within **5 working days** (Day 1 is the workday after receipt), with one **7-working-day extension** when practically impossible (`(B)(4)`). Total elapsed time can still be extended by mutual agreement, court order (`(C)`), or estimate/deposit pauses.
+* **Electronic Formats (`§ 2.2-3704(D), (G)`):** Converting an existing database to an available format regularly used by the agency (e.g., CSV/XLSX) and excising exempt fields is *not* creating a new record.
+* **Cardholder Names & Segregation (`§ 2.2-3704.01`, `§ 2.2-3705.2(9)`, `AO-08-19`):** Account numbers are exempt (`§ 2.2-3705.1(13)`), **cardholder names are not**. Releasable fields must be segregated and produced.
+* **Costs & Clock Tolling (`§ 2.2-3704(F), (H)`):** Agencies may recover reasonable actual costs (no general overhead, allocated fringe benefits, or secondary legal review). Charlottesville exempts requests under 15 minutes; Albemarle notes charges may apply over 30 minutes. Cost estimates and deposits (allowed when anticipated costs exceed $200) **pause the statutory clock**—reply promptly (30 days of silence withdraws the request).
+* **Guidance & Enforcement:** The [Virginia FOIA Advisory Council](https://foiacouncil.dls.virginia.gov/FOIAcouncil.htm) (`foiacouncil@dls.virginia.gov` · (804) 698-1810) provides free advisory opinions and legal guidance (it cannot mediate or compel production). Formal enforcement is by petition in court under `§ 2.2-3713`.
+
+Full statutory citations and exemption analysis: [docs/virginia-foia-law.md](docs/virginia-foia-law.md).
 
 ---
 
 ## Wave 1 FOIA Template
 
-Copy, fill in the bracketed fields, and submit to each target agency.
+Copy, replace the bracketed fields, and submit. (For Albemarle/ACPS, add a sentence confirming which entity's records are covered so you aren't billed twice.)
 
 ```text
-Subject: Virginia FOIA Request – Purchasing Card (P-Card) Policies and Transaction Data
+Subject: Virginia FOIA request — purchasing-card policies and transaction records
 
-Dear FOIA Officer,
+Dear FOIA Officer:
 
-Pursuant to the Virginia Freedom of Information Act (Va. Code § 2.2-3700 et seq.), I am a citizen of the Commonwealth of Virginia residing at [YOUR VIRGINIA STREET ADDRESS] requesting electronic copies of the following public records for [City of Charlottesville / Albemarle County]:
+Under the Virginia Freedom of Information Act, I request the following
+existing records for [PUBLIC BODY]. I am a Virginia citizen. My name and
+legal address are provided below.
 
-1. Current Purchasing Card (P-Card) policies, handbooks, and procurement manual sections governing single-transaction limits, monthly limits, split-transaction prohibitions, and restricted merchant categories (PDF).
+1. Purchasing-card and government-credit-card policies effective at any
+time from January 1, 2025 through [END DATE], including amendments and
+departmental supplements governing purchase limits, approvals, split
+purchases, prohibited uses, reconciliation, and exceptions. Electronic
+copies or links are preferred.
 
-2. A complete electronic database export (CSV or Excel .xlsx) of all Purchasing Card (P-Card) / government credit card transactions posted from January 1, 2025 through the date of this request, including all standard non-exempt fields maintained in the card management or ERP system:
-   - Transaction date and posting date
-   - Cardholder name (or unique cardholder identifier, if any name is legally exempt)
-   - Department / division / cost center
-   - Merchant / vendor name, city, and state
-   - Merchant Category Code (MCC) and description
-   - Transaction amount
-   - General ledger / account code and description
-   - Transaction description, memo, or business purpose
+2. Existing electronic transaction records for all covered card programs
+with posting dates from January 1, 2025 through [END DATE], including
+purchases, credits, refunds, reversals, and fees.
 
-Please exclude full credit card account numbers or other statutorily exempt fields. Pursuant to Va. Code § 2.2-3704(G), excising exempt fields from a database and converting data into CSV or Excel does not constitute creating a new public record. I am not requesting paper/PDF receipts or monthly statements at this time.
+Please include the following fields where maintained:
+- Transaction/reference ID and existing non-sensitive card identifier
+- Cardholder name
+- Public body/entity, department, school, fund, and cost center
+- Transaction date, posting date, and statement period
+- Merchant name, merchant identifier, city, state, and MCC
+- Transaction amount, currency, and debit/credit or transaction type
+- GL/account codes, allocation amounts, and existing descriptions
+- Business-purpose/memo fields
+- Existing invoice, purchase-order, reconciliation, and approval references
 
-Please provide an itemized written cost estimate pursuant to Va. Code § 2.2-3704(F) before incurring charges exceeding $50. Electronic delivery is preferred.
+CSV or XLSX is preferred where regularly used. Separate existing exports
+with their existing linking fields are acceptable. Please identify an
+available alternative if these formats are unavailable. I am not asking
+you to create new descriptive fields or a new combined analytical report.
 
-Sincerely,
-[Your Full Name]
-[Your Virginia Street Address]
-[Your Email & Phone Number]
+Please also provide any existing data dictionary or report documentation
+for the supplied exports.
+
+I exclude account numbers, routing information, authentication credentials,
+and legally protected student or other personal identifiers from my request.
+Please preserve the remaining nonexempt portions under Va. Code § 2.2-3704.01
+and identify the legal grounds for any withholding.
+
+I am not requesting receipts, monthly statements, or emails in this request.
+
+Please provide an advance cost estimate. I request a breakdown by task,
+staff time/rate, and other charges. Do not incur charges exceeding $50
+without my written authorization. If the anticipated cost exceeds that
+amount, please identify lower-cost existing reports or narrower options.
+
+Please identify any requested records held by another public body, if known.
+
+[FULL NAME]
+[VIRGINIA LEGAL ADDRESS]
+[EMAIL]
+[OPTIONAL PHONE]
 ```
 
-*(Optional Item 3: Request the Accounts Payable / Checkbook vendor payment ledger in CSV/XLSX for the same dates to audit non-card vendor payments.)*
+*(Need AP/checkbook ledgers too? Request them as a separately priced item—see [docs/foia-templates.md](docs/foia-templates.md).)*
 
 ---
 
-## Analysis Checklist
+## Analysis & Verification
 
-Run deterministic scripts (Python/SQL) on the CSVs before reviewing clusters with an LLM:
-
-1. **Single-Cardholder Exclusive Vendors:** Vendors receiving high cumulative spend (e.g., >$5k–$10k) where only **one** cardholder ever transacts with them.
-2. **Split Transactions & Limit Avoidance:** Same cardholder + same vendor within 1–7 days summing over single-transaction or small-purchase caps; clustering right below policy limits (e.g., $2,400–$2,499, $2,900–$2,999, $4,900–$4,999).
-3. **P2P & Payment Processors:** Charges containing `PAYPAL`, `VENMO`, `SQ *`, `CASH APP`, `STRIPE`, `ZELLE`, or individual personal names.
-4. **Cardholder–Vendor Overlap:** Fuzzy-matching cardholder names against vendor names.
-5. **High-Risk Spend Patterns:** Round-dollar recurring charges, weekend/holiday charges in non-emergency departments, gift cards, resalable electronics, rent/utilities, alcohol, food delivery apps, and cardholders spending 5×+ above department peers.
+1. **Validate Data First:** Reconcile totals against credits/reversals, split GL allocation rows, and statement periods before running anomaly scripts. Never double-count card-issuer payments in AP ledgers or county-to-school transfers.
+2. **Run Deterministic Checks:** Flag single-cardholder exclusive vendors, split transactions against the **historical** policy in force on the purchase date, payment-processor descriptors (`PAYPAL`, `VENMO`, `SQ *`, `STRIPE`, `ZELLE`), cardholder–vendor name overlaps, duplicate payments across systems, unmatched returns, self-approvals, and post-termination use.
+3. **Verify Independently Before Public Claims:**
+   * **Corporate filings:** [Virginia SCC Clerk's Information System (CIS)](https://cis.scc.virginia.gov/) (note: registered agents may be lawyers/services and do not alone prove beneficial ownership).
+   * **Property records:** [Charlottesville GIS Viewer](https://www.charlottesville.gov/gisviewer) and [Albemarle GIS Mapping](https://www.albemarle.org/government/information-technology/geographic-information-system-gis-mapping) (ownership does not alone prove residence or control of a tenant business).
+   * **Wave 2 FOIA:** Pull itemized receipts, approvals, vendor onboarding records, contracts, and narrow email threads for top leads, and give the agency/individual an opportunity to explain.
+4. **Escalation Channels:**
+   * **Albemarle County / ACPS:** [Albemarle Fraud, Waste & Abuse Reporting System](https://www.albemarle.org/government/finance-and-budget/fraud-waste-abuse-1928) (explicitly covers county and school P-card misuse).
+   * **Suspected Crimes:** Refer documented evidence to appropriate local law enforcement or the Commonwealth's Attorney. *(Note: Virginia's Auditor of Public Accounts fraud unit excludes ordinary local-government employees; it covers state employees and certain constitutional officers' state funds.)*
+   * **Local Press:** Share verified records with local investigative outlets (*Charlottesville Tomorrow*, *C-VILLE Weekly*, *The Daily Progress*, *VPM*).
 
 ---
 
-## Verification & Wave 2
+## Supporting Documentation
 
-Anomalies are leads, not proof. Before making any public claim:
+All citations, statutory analyses, local procurement findings, and verification details live in [`docs/`](docs/README.md):
 
-1. **Corporate Filings:** Look up suspicious LLCs/vendors in the [Virginia SCC Clerk's Information System (CIS)](https://cis.scc.virginia.gov/)—check the registered agent, principal office address, and formation date.
-2. **Property Records:** Cross-check vendor addresses against Charlottesville GIS / Albemarle GIS-Web real estate assessment records for ties to employees or relatives.
-3. **Wave 2 FOIA:** Request itemized receipts, monthly statements, supervisor approvals, and relevant emails *only* for the specific flagged transaction IDs and date windows.
-4. **Escalation:** Share verified documentation with local investigative journalists (*Charlottesville Tomorrow*, *C-VILLE Weekly*, *The Daily Progress*, *VPM*) and/or refer directly to the City/County Internal Auditor, Commonwealth's Attorney, or the [Virginia Auditor of Public Accounts](https://www.apa.virginia.gov/).
+* [docs/agencies-and-contacts.md](docs/agencies-and-contacts.md) — Verified contacts, portals, custody overlap, and regional authorities
+* [docs/virginia-foia-law.md](docs/virginia-foia-law.md) — VFOIA statutes, fee rules, exemptions, and `AO-08-19`
+* [docs/procurement-and-thresholds.md](docs/procurement-and-thresholds.md) — Local procurement rules, conflicting published limits, and custody notes
+* [docs/methodology-and-verification.md](docs/methodology-and-verification.md) — Forensic checks, false-positive safeguards, verification limits, and escalation channels
+* [docs/foia-templates.md](docs/foia-templates.md) — Wave 1 & Wave 2 request templates and agency-specific clauses
