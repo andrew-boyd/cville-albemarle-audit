@@ -12,6 +12,7 @@ Primary-source research, statutory citations, verified contacts, and audit metho
 | [virginia-foia-law.md](virginia-foia-law.md) | Virginia FOIA statutes (`Va. Code § 2.2-3700 et seq.`), timelines, fee/tolling rules, electronic-format rights, exemptions, and FOIA Advisory Council guidance (`AO-08-19`). |
 | [procurement-and-thresholds.md](procurement-and-thresholds.md) | Published Charlottesville and Albemarle procurement rules, conflicting card-limit sources, and historical-policy requirements. |
 | [methodology-and-verification.md](methodology-and-verification.md) | Data validation, anomaly heuristics with false-positive mitigations, SCC/GIS evidentiary limits, and verified reporting/escalation channels. |
+| [data-publishing-policy.md](data-publishing-policy.md) | Virginia legal landscape for republishing public records, defamation guardrails, PII/card-number scrubbing, and provenance handling. |
 | [foia-templates.md](foia-templates.md) | Ready-to-file Wave 1 templates (general, Albemarle/ACPS coordinated custody, AP/checkbook add-on) and Wave 2 scoping guide. |
 
 ## Verification Notes

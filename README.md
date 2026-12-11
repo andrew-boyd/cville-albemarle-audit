@@ -135,4 +135,5 @@ All citations, statutory analyses, local procurement findings, and verification 
 * [docs/virginia-foia-law.md](docs/virginia-foia-law.md) — VFOIA statutes, fee rules, exemptions, and `AO-08-19`
 * [docs/procurement-and-thresholds.md](docs/procurement-and-thresholds.md) — Local procurement rules, conflicting published limits, and custody notes
 * [docs/methodology-and-verification.md](docs/methodology-and-verification.md) — Forensic checks, false-positive safeguards, verification limits, and escalation channels
+* [docs/data-publishing-policy.md](docs/data-publishing-policy.md) — Republishing rules, defamation guardrails, PII scrubbing, and provenance
 * [docs/foia-templates.md](docs/foia-templates.md) — Wave 1 & Wave 2 request templates and agency-specific clauses

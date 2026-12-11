@@ -1,0 +1,17 @@
+# Unmodified agency exports and private investigative work (never commit blindly)
+data/raw/
+data/private/
+work/
+notes/
+
+# Local secrets & environment
+.env
+.env.*
+.venv/
+venv/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
